@@ -1,0 +1,188 @@
+body{
+margin: 0;
+background-color: rgba(0, 0, 0, 0.836);
+
+}
+
+.off {
+  display: none;
+}
+
+
+h2{
+color: rgb(37, 37, 37);
+font-size: 60px;
+font-family: Arial, Helvetica, sans-serif;
+margin-left: 100px;
+}
+
+.buttontop{
+border-radius: 9px;
+width: 10%;
+height: 40px;
+box-shadow: 30px;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 25px;
+
+}
+
+button:hover{
+    background-color: rgba(0, 0, 0, 0.11);
+}
+
+.topo{
+width: 99,8%;
+background-color: rgba(128, 128, 128, 0.836);
+height: 100px;
+top: 0;
+display: flex;
+align-items: center;
+border: 3px solid rgb(243, 238, 238);
+gap: 10%;
+border-radius: 15px;
+}
+
+
+.dados{
+margin-top: 9%;
+margin-left: 26%;
+background-color: white;
+width: 40%;
+align-items: center;
+text-align: center;
+padding: 30px;
+border-radius: 8px;
+position: fixed;
+z-index: 9999999;
+transform: translate(0%, 0%);
+}
+
+.fundo{
+  z-index: 9999998;
+  background-color: rgba(0, 0, 0, 0.493);
+  inset: 0;
+  position: fixed;
+}
+
+h3{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 30px;
+}
+
+
+h4{
+color: rgb(0, 0, 0);
+font-size: 30px;
+font-family: cursive;
+margin-left: 2vh;
+margin: 0;
+}
+
+input{
+border-radius: 5px;
+padding: 8px;
+width: 50%;
+}
+
+
+.buttonadd{
+border-radius: 5px;
+padding: 10px;
+height: 40px;
+width: 30%;
+gap: 30px;
+margin-top: 5%;
+}
+
+.buttonremove{
+border-radius: 5px;
+padding: 10px;
+height: 40px;
+width: 10%;
+gap: 10px;
+margin-top: 5%;
+margin-left: 40px;
+}
+
+#listaContatos{
+    margin-top: 20px;
+      position: relative;
+      z-index: 1;
+}
+
+.cont{
+  background-color: #d3cece;
+    border-radius: 18px;
+    text-align: center;
+    height: 13vh;
+    width: 60%; 
+    margin-bottom: 10px;
+    justify-content: space-around;
+    display: flex;
+    position: relative;
+    align-items: center;
+    z-index: 1;
+    margin: auto;
+    margin-bottom: 20px;
+    border: 3px solid #0e66e9;
+}
+
+
+.linha{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    
+}
+
+.linha strong{
+    width: 100px;
+}
+
+strong{
+  font-size: 25px;
+}
+
+span{
+  font-size: 25px;
+}
+
+.btn-editar{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn-excluir{
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-editar:hover{
+    background-color: #45a049;
+}
+
+.btn-excluir:hover{
+    background-color: #d32f2f;
+}
+
+.foto-contato{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+      margin-left: -60px;
+}
+
+#pesquisa{
+border-radius: 10px;
+border: 2px solid #000000;
+}

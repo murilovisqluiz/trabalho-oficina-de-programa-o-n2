@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="topo ">
+
+                        <h2>Contatos</h2>
+
+        <input type="text" id="pesquisa" placeholder="Pesquisar contato..."onkeyup="pesquisarContato()">
+
+<button type="button" onclick="adicionar()" class="buttontop" >Adicionar</button>
+
+</div>
+
+
+<div id="fundo" class="fundo off"></div>
+<div id="adicionar" class="dados off ">
+
+
+<h3>Nome</h3>
+
+    <input type="text" id="nome" placeholder="nome">
+
+ <h3>Número</h3>
+
+    <input type="tel" id="numero"  placeholder="numero">
+
+<h3>Apelido</h3>
+
+    <input type="text"  id="apelido"  placeholder="apelido">
+<br>
+<button type="button" onclick="add()" class="buttonadd">Adicionar</button>
+<button type="button" onclick="sumir()" class="buttonremove">Voltar</button>
+
+</div>
+
+<div id="listaContatos"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
